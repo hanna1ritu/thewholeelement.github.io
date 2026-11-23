@@ -1,251 +1,275 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Whole Element | Bringing Whole Elements to Every Plate</title>
-  <meta name="description" content="Bringing whole elements to every plate. Explore our wholesome, minimally processed food offerings.">
-  <style>
-    :root {
-      --primary: #2d5a27;       /* Earthy forest green */
-      --primary-dark: #1f3f1b;
-      --accent: #d97736;        /* Warm terracotta */
-      --bg-light: #faf9f5;      /* Warm off-white */
-      --text-main: #2b2b2b;
-      --text-muted: #5e5e5e;
-      --white: #ffffff;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: var(--bg-light);
-      color: var(--text-main);
-      line-height: 1.6;
-    }
-
-    /* Navigation */
-    header {
-      background-color: var(--white);
-      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-
-    .nav-container {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 1rem 2rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .logo {
-      font-size: 1.4rem;
-      font-weight: 700;
-      color: var(--primary);
-      text-decoration: none;
-      letter-spacing: -0.5px;
-    }
-
-    nav a {
-      margin-left: 1.5rem;
-      text-decoration: none;
-      color: var(--text-main);
-      font-weight: 500;
-      transition: color 0.2s;
-    }
-
-    nav a:hover {
-      color: var(--primary);
-    }
-
-    /* Hero Section */
-    .hero {
-      background: linear-gradient(135deg, #e9efe6 0%, #f5f2eb 100%);
-      text-align: center;
-      padding: 6rem 2rem;
-    }
-
-    .hero h1 {
-      font-size: 3rem;
-      color: var(--primary);
-      margin-bottom: 1rem;
-      letter-spacing: -1px;
-    }
-
-    .hero p.caption {
-      font-size: 1.35rem;
-      color: var(--text-muted);
-      max-width: 600px;
-      margin: 0 auto 2rem;
-      font-weight: 400;
-    }
-
-    .btn {
-      display: inline-block;
-      background-color: var(--primary);
-      color: var(--white);
-      padding: 0.85rem 2rem;
-      border-radius: 6px;
-      text-decoration: none;
-      font-weight: 600;
-      transition: background-color 0.2s;
-    }
-
-    .btn:hover {
-      background-color: var(--primary-dark);
-    }
-
-    /* General Sections */
-    section {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 4.5rem 2rem;
-    }
-
-    h2 {
-      font-size: 2rem;
-      color: var(--primary);
-      margin-bottom: 1.5rem;
-      text-align: center;
-    }
-
-    /* About Section */
-    .about-text {
-      max-width: 750px;
-      margin: 0 auto;
-      text-align: center;
-      font-size: 1.1rem;
-      color: var(--text-muted);
-    }
-
-    /* Offerings Grid */
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 2rem;
-      margin-top: 2.5rem;
-    }
-
-    .card {
-      background: var(--white);
-      padding: 2rem;
-      border-radius: 10px;
-      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
-      border-top: 4px solid var(--primary);
-    }
-
-    .card h3 {
-      margin-bottom: 0.75rem;
-      color: var(--text-main);
-    }
-
-    .card p {
-      color: var(--text-muted);
-      font-size: 0.95rem;
-    }
-
-    /* Contact Section */
-    .contact-box {
-      background: var(--white);
-      padding: 3rem 2rem;
-      border-radius: 12px;
-      text-align: center;
-      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
-    }
-
-    .contact-box p {
-      margin-bottom: 1.5rem;
-      color: var(--text-muted);
-    }
-
-    /* Footer */
-    footer {
-      background-color: var(--primary-dark);
-      color: var(--white);
-      text-align: center;
-      padding: 2rem;
-      font-size: 0.9rem;
-    }
-
-    @media (max-width: 600px) {
-      .hero h1 { font-size: 2.2rem; }
-      .nav-container { flex-direction: column; gap: 0.75rem; }
-      nav a { margin: 0 0.75rem; }
-    }
-  </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Whole Element — Maximum nutrition on every plate</title>
+  <meta name="description" content="Slow-simmered fish head and bone broths, chicken bone broth, nutrient-dense ready meals, personal chef meal prep and retreat catering." />
+  <meta name="theme-color" content="#1f3a2e" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
 
-  <!-- Header & Navigation -->
-  <header>
-    <div class="nav-container">
-      <a href="#" class="logo">The Whole Element</a>
-      <nav>
-        <a href="#about">About</a>
-        <a href="#offerings">What We Do</a>
-        <a href="#contact">Contact</a>
-      </nav>
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container">
+      <a href="#top" class="logo" aria-label="The Whole Element home">
+        <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="32" r="22" fill="none" stroke="#e8b44c" stroke-width="5"/>
+          <circle cx="32" cy="32" r="7" fill="#e8b44c"/>
+        </svg>
+        The Whole Element
+      </a>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
+      <ul class="nav-links">
+        <li><a href="#products">Broths &amp; Meals</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#plant">Plant-Based</a></li>
+        <li><a href="#process">How it works</a></li>
+        <li><a href="#contact" class="btn btn-primary">Get in touch</a></li>
+      </ul>
     </div>
   </header>
 
-  <!-- Hero Banner -->
-  <div class="hero">
-    <h1>The Whole Element</h1>
-    <p class="caption">Bringing whole elements to every plate</p>
-    <a href="#contact" class="btn">Get in Touch</a>
-  </div>
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Nourishment, simplified</span>
+          <h1>Maximum nutrition on <em>every plate.</em></h1>
+          <p class="lead">Slow-simmered fish head and bone broths, chicken bone broth and whole-food meals — made for people who want to eat well without the hours in the kitchen.</p>
+          <div class="hero-cta">
+            <a href="#products" class="btn btn-primary">Explore our broths</a>
+            <a href="#services" class="btn btn-ghost">Chef &amp; catering services</a>
+          </div>
+          <div class="hero-tags">
+            <span class="tag">Nose-to-tail</span>
+            <span class="tag">Whole ingredients</span>
+            <span class="tag">High protein</span>
+            <span class="tag">High fibre</span>
+          </div>
+        </div>
 
-  <!-- About Section -->
-  <section id="about">
-    <h2>Our Philosophy</h2>
-    <p class="about-text">
-      At <strong>The Whole Element</strong>, we believe great food starts with simple, unprocessed ingredients. 
-      [Update this paragraph with your story—describe your passion for whole foods, local sourcing, or nutrition.]
-    </p>
-  </section>
-
-  <!-- Offerings Section -->
-  <section id="offerings">
-    <h2>What We Bring to the Table</h2>
-    <div class="grid">
-      <div class="card">
-        <h3>Whole Ingredients</h3>
-        <p>[Describe your first core product, meal service, or ingredient focus here.]</p>
+        <div class="hero-art" aria-hidden="true">
+          <svg class="float" viewBox="0 0 400 380" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="bowl" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#f7f2e8"/><stop offset="1" stop-color="#d9cdb4"/>
+              </linearGradient>
+              <radialGradient id="broth" cx=".5" cy=".4" r=".7">
+                <stop offset="0" stop-color="#f3c969"/><stop offset="1" stop-color="#c98f22"/>
+              </radialGradient>
+            </defs>
+            <ellipse cx="200" cy="335" rx="150" ry="18" fill="rgba(0,0,0,.25)"/>
+            <path d="M40 190 H360 C360 285 290 340 200 340 C110 340 40 285 40 190Z" fill="url(#bowl)"/>
+            <ellipse cx="200" cy="190" rx="160" ry="38" fill="#efe6d2"/>
+            <ellipse cx="200" cy="192" rx="146" ry="31" fill="url(#broth)"/>
+            <!-- floating ingredients -->
+            <circle cx="150" cy="190" r="7" fill="#8fa88a"/>
+            <circle cx="238" cy="198" r="6" fill="#5f8a5a"/>
+            <circle cx="205" cy="184" r="5" fill="#fff4d6"/>
+            <ellipse cx="262" cy="186" rx="10" ry="4" fill="#b5643c" transform="rotate(-15 262 186)"/>
+            <ellipse cx="170" cy="203" rx="9" ry="3.5" fill="#fff4d6" transform="rotate(12 170 203)"/>
+            <!-- steam -->
+            <path class="steam" d="M150 150 C130 120 170 100 150 65"/>
+            <path class="steam" d="M200 145 C180 112 220 92 200 52"/>
+            <path class="steam" d="M250 150 C230 120 270 100 250 65"/>
+          </svg>
+        </div>
       </div>
-      <div class="card">
-        <h3>Thoughtful Sourcing</h3>
-        <p>[Describe how you partner with local growers, farmers, or sustainable suppliers.]</p>
-      </div>
-      <div class="card">
-        <h3>Everyday Nourishment</h3>
-        <p>[Describe how your products or services fit easily into your customers' daily meals.]</p>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Contact Section -->
-  <section id="contact">
-    <div class="contact-box">
-      <h2>Connect With Us</h2>
-      <p>Have questions, wholesale inquiries, or want to learn more? Reach out directly.</p>
-      <!-- Replace the email below with your actual business email -->
-      <a href="mailto:hello@yourdomain.com" class="btn">hello@yourdomain.com</a>
-    </div>
-  </section>
+    <!-- VALUES STRIP -->
+    <section class="stats">
+      <div class="container stats-grid">
+        <div class="stat"><strong>Nose-to-tail</strong><span>Fish heads &amp; bones put to good use</span></div>
+        <div class="stat"><strong>Slow-simmered</strong><span>Broths made patiently, not rushed</span></div>
+        <div class="stat"><strong>Whole food</strong><span>Real ingredients, nothing hidden</span></div>
+        <div class="stat"><strong>Convenient</strong><span>Heat, eat and feel good</span></div>
+      </div>
+    </section>
 
-  <!-- Footer -->
+    <!-- PRODUCTS -->
+    <section class="section" id="products">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Broths &amp; Meals</span>
+          <h2>Deeply nourishing, ready when you are.</h2>
+          <p>Our broths are the foundation of everything we cook — rich in flavour, gentle on the body, and ready in minutes.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card reveal">
+            <div class="icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12c3-5 8-6 13-3l5-3v12l-5-3c-5 3-10 2-13-3z"/><circle cx="8" cy="11" r=".8" fill="currentColor"/></svg>
+            </div>
+            <h3>Fish Head &amp; Bone Broth</h3>
+            <p>A delicate, silky broth simmered from whole fish heads and bones — clean tasting and full of body.</p>
+            <ul><li>Nose-to-tail, zero waste</li><li>Light, savoury, easy to sip</li><li>Great as a base for soups &amp; stews</li></ul>
+          </article>
+
+          <article class="card featured reveal">
+            <span class="badge">Staple</span>
+            <div class="icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16a8 8 0 0 1-16 0z"/><path d="M9 7c0-2 2-2 2-4M14 7c0-2 2-2 2-4"/></svg>
+            </div>
+            <h3>Chicken Bone Broth</h3>
+            <p>Our classic: roasted chicken bones, aromatics and time. Comforting, golden and deeply savoury.</p>
+            <ul><li>Sip it, cook with it, freeze it</li><li>Portioned for convenience</li><li>Made with real, whole ingredients</li></ul>
+          </article>
+
+          <article class="card reveal">
+            <div class="icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="12" rx="3"/><path d="M7 8V6a5 5 0 0 1 10 0v2"/></svg>
+            </div>
+            <h3>Ready Meals</h3>
+            <p>Broth-based soups, stews and grain bowls, balanced for protein and fibre and packed in grab-and-heat portions.</p>
+            <ul><li>Ready in minutes</li><li>Balanced, satisfying portions</li><li>Meat, fish and plant options</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Services</span>
+          <h2>Bring the kitchen to you.</h2>
+          <p>From weekly meal prep to full retreat catering, we cook with the same nutrient-first philosophy.</p>
+        </div>
+
+        <div class="service-list">
+          <a href="#contact" class="service reveal">
+            <div class="num">01</div>
+            <div>
+              <h3>Personal Chef &amp; Meal Prep Planning</h3>
+              <p>We plan your week around your goals, tastes and dietary needs — then shop, cook and stock your fridge so healthy eating just happens.</p>
+            </div>
+            <div class="arrow">→</div>
+          </a>
+          <a href="#contact" class="service reveal">
+            <div class="num">02</div>
+            <div>
+              <h3>Yoga Retreat Catering</h3>
+              <p>Grounding, energising menus designed for retreat rhythms — morning to evening, with vegan, vegetarian and broth-based options for every guest.</p>
+            </div>
+            <div class="arrow">→</div>
+          </a>
+          <a href="#contact" class="service reveal">
+            <div class="num">03</div>
+            <div>
+              <h3>Custom Menus &amp; Events</h3>
+              <p>Workshops, wellness events and private gatherings — thoughtful, whole-food menus tailored to your group and your venue.</p>
+            </div>
+            <div class="arrow">→</div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLANT BASED -->
+    <section class="section plant" id="plant">
+      <div class="container plant-grid">
+        <div class="reveal">
+          <span class="eyebrow">Vegan &amp; Vegetarian</span>
+          <h2>Plants, done properly.</h2>
+          <p class="lead">Our vegan and vegetarian dishes start from whole ingredients — legumes, ancient grains, seeds, nuts and vegetables — to lift both the protein and the fibre in every plate. Satisfying, never boring.</p>
+          <div class="chips">
+            <span>Lentils &amp; beans</span><span>Tempeh &amp; tofu</span><span>Quinoa &amp; millet</span><span>Hemp &amp; chia</span><span>Leafy greens</span><span>Roasted veg</span>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <div class="bars">
+            <div class="bar-row"><header><span>Protein-forward</span><span>Design goal</span></header><div class="bar"><i data-w="88"></i></div></div>
+            <div class="bar-row"><header><span>Fibre-rich</span><span>Design goal</span></header><div class="bar"><i data-w="92"></i></div></div>
+            <div class="bar-row"><header><span>Whole ingredients</span><span>Design goal</span></header><div class="bar"><i data-w="100"></i></div></div>
+            <div class="bar-row"><header><span>Flavour</span><span>Always</span></header><div class="bar"><i data-w="96"></i></div></div>
+          </div>
+          <p class="bars-note">Illustrative of our cooking approach, not measured nutritional values.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">How it works</span>
+          <h2>Simple from first hello to last bite.</h2>
+        </div>
+        <div class="steps">
+          <div class="step reveal"><h3>Tell us your goals</h3><p>Dietary needs, tastes, headcount, schedule — we start by listening.</p></div>
+          <div class="step reveal"><h3>We plan the menu</h3><p>A tailored plan built on broths and whole ingredients, with your approval.</p></div>
+          <div class="step reveal"><h3>We cook</h3><p>Slow-simmered, freshly prepared and portioned — in your kitchen or ours.</p></div>
+          <div class="step reveal"><h3>You enjoy</h3><p>Heat, eat and feel nourished. We handle the rest.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-wrap reveal">
+          <div>
+            <span class="eyebrow">Get in touch</span>
+            <h2>Let's nourish you.</h2>
+            <p class="lead">Ask about our broths, book a personal chef, or plan your next retreat. We'll reply within a couple of days.</p>
+            <div class="contact-info">
+              <span>✉ <a href="mailto:hello@yourdomain.com">hello@yourdomain.com</a></span>
+              <span>☎ +61 000 000 000</span>
+              <span>⌖ Sydney, Australia</span>
+            </div>
+          </div>
+
+          <form id="contact-form">
+            <div class="row">
+              <div class="field"><label for="name">Name</label><input id="name" name="name" required placeholder="Your name" /></div>
+              <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required placeholder="you@email.com" /></div>
+            </div>
+            <div class="field">
+              <label for="interest">I'm interested in</label>
+              <select id="interest" name="interest">
+                <option>Broths &amp; ready meals</option>
+                <option>Personal chef / meal prep</option>
+                <option>Yoga retreat catering</option>
+                <option>Vegan / vegetarian menus</option>
+                <option>Something else</option>
+              </select>
+            </div>
+            <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="Tell us a little about what you need…"></textarea></div>
+            <button class="btn btn-primary" type="submit">Send enquiry</button>
+            <p class="form-msg" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
   <footer>
-    <p>&copy; 2026 The Whole Element. Bringing whole elements to every plate.</p>
+    <div class="container">
+      <div class="foot">
+        <div>
+          <div class="logo">The Whole Element</div>
+          <p>Bringing maximum nutrition to every plate.</p>
+        </div>
+        <nav class="foot-links">
+          <a href="#products">Broths &amp; Meals</a>
+          <a href="#services">Services</a>
+          <a href="#plant">Plant-Based</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <p class="copy">© <span id="year"></span> The Whole Element. All rights reserved.</p>
+    </div>
   </footer>
 
+  <script src="js/main.js"></script>
 </body>
 </html>
