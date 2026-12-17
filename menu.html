@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>This Week's Menu | Bone Broth Meals &amp; Sauces, Sydney | The Whole Element</title>
+  <meta name="description" content="See and order this week's bone broth curries, stews, grain bowls and broth-based sauces from The Whole Element in Sydney. Menu changes weekly." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://www.yourdomain.com/menu.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="The Whole Element" />
+  <meta property="og:locale" content="en_AU" />
+  <meta property="og:title" content="This Week's Menu | The Whole Element" />
+  <meta property="og:description" content="Bone broth curries, stews, bowls and sauces. Order by email. Menu changes weekly." />
+  <meta property="og:url" content="https://www.yourdomain.com/menu.html" />
+  <meta property="og:image" content="https://www.yourdomain.com/assets/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="manifest" href="site.webmanifest" />
+  <meta name="theme-color" content="#f4f1e8" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- GOOGLE ANALYTICS 4 (optional): replace G-XXXXXXXXXX with your ID, then remove this comment wrapper
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+  -->
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container">
+      <a href="index.html" class="brand" aria-label="The Whole Element home">
+        <img src="assets/logo-mark.png" width="52" height="57" alt="The Whole Element logo" />
+        <div><span>The Whole Element</span><small>Slow-simmered · Whole &amp; honest</small></div>
+      </a>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
+      <ul class="nav-links">
+        <li><a href="index.html#method">Our Method</a></li>
+        <li><a href="index.html#plants">32 Plants</a></li>
+        <li><a href="index.html#sauces">Sauces</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="menu.html" class="active">This Week's Menu</a></li>
+        <li><a href="index.html#contact" class="btn btn-primary btn-sm">Enquire</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <span class="eyebrow reveal" data-week></span>
+        <h1 class="reveal d1">This week's <em>menu.</em></h1>
+        <p class="lead reveal d2" style="margin-top:20px" data-intro></p>
+        <div class="info-bar reveal">
+          <div><small>Order by</small><strong data-orderby></strong></div>
+          <div><small>We cook</small><strong data-cookday></strong></div>
+          <div><small>You receive</small><strong data-delivery></strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:50px" id="sauces">
+      <div class="container">
+        <div class="filters" id="filters"></div>
+        <div id="menuRoot"></div>
+        <noscript><p>Please enable JavaScript to see this week's menu, or email us at the address on our <a href="index.html#contact">contact page</a>.</p></noscript>
+
+        <div class="mini-plants reveal">
+          <div><b><span data-plant-count>0</span><small data-goal-slot> / <span data-plant-goal>32</span></small></b></div>
+          <div>
+            <h3>Plant varieties on this week's menu</h3>
+            <div class="plant-chips" id="trackerChips"></div>
+          </div>
+        </div>
+
+        <p class="reveal" style="margin-top:40px;color:var(--muted);max-width:640px">Pick your dishes, add them to your order, and send. We'll confirm by email. Have allergies or a special request? Add a note to your order or <a href="index.html#contact" style="color:var(--terracotta);font-weight:700">get in touch</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <div class="order-bar" id="orderBar" role="region" aria-label="Your order">
+    <div><b id="orderTotal">$0</b><small id="orderCount">0 items</small></div>
+    <button class="btn btn-primary btn-sm" id="sendOrder" type="button">Send order by email →</button>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="foot">
+        <div>
+          <div class="brand-box"><img src="assets/logo-mark.png" alt="" /><span>The Whole Element</span></div>
+          <p>Slow-simmered · Whole &amp; honest.</p>
+        </div>
+        <nav class="foot-links">
+          <a href="index.html#method">Our Method</a><a href="index.html#plants">32 Plants</a><a href="menu.html">This Week's Menu</a><a href="index.html#services">Services</a><a href="index.html#contact">Contact</a>
+        </nav>
+      </div>
+      <p class="copy">© <span id="year"></span> The Whole Element. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="data/menu.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
